@@ -1,0 +1,12 @@
+MC 41
+correlation 81
+morris 95
+sobol 187 sum S1 [0.9868725854155275, 0.9828052833353521]
+rank stability 360
+stochastic 361
+  S01 HP                                       LCC 9.84 (8.02-12.07)  GWP 5.26  P(LCC<HP) 0.000  P(GWP<HP) 0.000
+  S02 EE reference                             LCC 9.53 (7.69-11.82)  GWP 5.15  P(LCC<HP) 0.750  P(GWP<HP) 0.660
+  S03 EE porous separator                      LCC 10.36 (8.33-12.92)  GWP 6.64  P(LCC<HP) 0.231  P(GWP<HP) 0.002
+  S04 EE 2025 stack                            LCC 12.53 (9.69-16.55)  GWP 5.69  P(LCC<HP) 0.010  P(GWP<HP) 0.214
+  EE optimised (NiMoN/MMO/HWK9, 100 mA/cm2)    LCC 9.00 (7.26-11.16)  GWP 5.12  P(LCC<HP) 0.981  P(GWP<HP) 0.703
+  EE optimised + wind PPA                      LCC 9.10 (7.36-11.28)  GWP 1.72  P(LCC<HP) 0.966  P(GWP<HP) 1.000

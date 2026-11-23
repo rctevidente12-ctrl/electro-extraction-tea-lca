@@ -1,0 +1,29 @@
+Quadratic ridge [0.8797, 0.9908, 0.9992, 0.9527] 19
+Random forest [0.957, 0.9858, 0.9754, 0.9874] 112
+Gradient boosting [0.9899, 0.9963, 0.9965, 0.9975] 242
+MLP 64-64 [0.9934, 0.9984, 0.9988, 0.9937] 257
+Gaussian process [0.9976, 0.9998, 1.0, 1.0] 667
+  lcc                      Quadratic ridge    R2 0.8797  MAPE 0.0641
+  gwp                      Quadratic ridge    R2 0.9908  MAPE 0.0332
+  SEC                      Quadratic ridge    R2 0.9992  MAPE 0.0044
+  tci                      Quadratic ridge    R2 0.9527  MAPE 0.0457
+  lcc                      Random forest      R2 0.957  MAPE 0.0539
+  gwp                      Random forest      R2 0.9858  MAPE 0.0372
+  SEC                      Random forest      R2 0.9754  MAPE 0.0237
+  tci                      Random forest      R2 0.9874  MAPE 0.0206
+  lcc                      Gradient boosting  R2 0.9899  MAPE 0.0250
+  gwp                      Gradient boosting  R2 0.9963  MAPE 0.0206
+  SEC                      Gradient boosting  R2 0.9965  MAPE 0.0090
+  tci                      Gradient boosting  R2 0.9975  MAPE 0.0117
+  lcc                      MLP 64-64          R2 0.9934  MAPE 0.0160
+  gwp                      MLP 64-64          R2 0.9984  MAPE 0.0118
+  SEC                      MLP 64-64          R2 0.9988  MAPE 0.0052
+  tci                      MLP 64-64          R2 0.9937  MAPE 0.0148
+  lcc                      Gaussian process   R2 0.9976  MAPE 0.0064
+  gwp                      Gaussian process   R2 0.9998  MAPE 0.0032
+  SEC                      Gaussian process   R2 1.0  MAPE 0.0002
+  tci                      Gaussian process   R2 1.0  MAPE 0.0008
+  extrapolation lcc        MLP 64-64          R2 0.977  MAPE 0.0402
+  extrapolation gwp        MLP 64-64          R2 0.9863  MAPE 0.0406
+  library stacks lcc       MLP 64-64          R2 None  MAPE 0.0129
+  library stacks gwp       MLP 64-64          R2 None  MAPE 0.0147

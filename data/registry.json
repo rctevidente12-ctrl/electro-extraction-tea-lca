@@ -1,0 +1,1604 @@
+{
+ "P": {
+  "M_bm": 3000,
+  "w_Ni": 0.1255,
+  "w_Co": 0.0683,
+  "w_Mn": 0.0712,
+  "w_Li": 0.0297,
+  "w_Cu": 0.0642,
+  "w_Al": 0.0355,
+  "w_Fe": 0.0026,
+  "eL_NiCoMn": 0.97,
+  "eL_Li": 0.98,
+  "eL_Cu": 0.7,
+  "eL_Al": 0.6,
+  "eL_Fe": 0.9,
+  "SL": 100,
+  "H_free": 0.3,
+  "acid_excess": 1.1,
+  "h2o2_bm": 0.04,
+  "water_bm": 3.8,
+  "q_leach": 1.5,
+  "e_bop": 40,
+  "eP": 0.97,
+  "mn_pay_frac": 0.95,
+  "j": 50,
+  "T_cell": 40,
+  "pH_cath": 8.5,
+  "pH_an": 1.0,
+  "tau_alk": 1.5,
+  "tau_neu": 1.15,
+  "tau_a": 1.1,
+  "eta10_NiMoN": 37,
+  "d_eta_c": 0.05,
+  "d_eta_a": 0.05,
+  "k_so4": 1.0,
+  "asr_porous": 1.0,
+  "gap_c": 3.0,
+  "gap_a": 2.0,
+  "kappa_c": 0.06,
+  "kappa_a": 0.2,
+  "asr_contact": 0.1,
+  "v_bubble": 0.1,
+  "perm_scale": 0.9,
+  "perm_porous": 0.6,
+  "f_par": 0.03,
+  "eta_rect": 0.96,
+  "r_acid": 0.7,
+  "na2so4_makeup": 0.005,
+  "e_bop_ee": 20,
+  "life_scale_c": 1.0,
+  "life_scale_a": 1.0,
+  "life_scale_m": 1.0,
+  "k_mem_cost": 1.0,
+  "k_cat_cost": 1.0,
+  "k_an_cost": 1.0,
+  "P_Ru": 1200,
+  "P_Ir": 4600,
+  "pgm_load": 1.0,
+  "c_frame_m2": 300,
+  "f_stack_inst": 1.5,
+  "k_repl": 1.0,
+  "m_ni_m2": 1.0,
+  "m_ss_m2": 1.5,
+  "m_ti_m2": 1.0,
+  "M_ref": 16560,
+  "C_ref": 44.0,
+  "cepci_ratio": 0.996,
+  "s_leach": 0.45,
+  "s_purif": 0.2,
+  "s_prec": 0.15,
+  "s_li": 0.2,
+  "n_scale": 0.6,
+  "c_rect_kw": 200,
+  "f_ee_inst": 1.5,
+  "f_cont_ee": 0.15,
+  "c_eebop_frac": 0.08,
+  "f_wc": 0.05,
+  "f_loc": 1.0,
+  "p_el": 0.095,
+  "p_h2so4": 146,
+  "p_h2o2": 700,
+  "p_naoh": 600,
+  "p_na2so4": 216,
+  "c_na2so4": 60,
+  "e_na2so4": 0.15,
+  "p_ng": 0.0048,
+  "P_Pt": 1200,
+  "pt_load": 0.5,
+  "c_residue": 60,
+  "n_staff": 15,
+  "wage": 70000,
+  "f_maint": 0.04,
+  "f_ins": 0.015,
+  "f_overhead": 0.5,
+  "t_op": 7500,
+  "P_Ni": 15.17,
+  "P_Co": 52.36,
+  "P_Mn": 3.31,
+  "pay_Ni": 0.915,
+  "pay_Co": 0.7,
+  "pay_Mn": 0.0,
+  "pay_bm": 0.65,
+  "p_h2": 1.5,
+  "r": 0.08,
+  "life": 20,
+  "tax": 0.21,
+  "dep_years": 7,
+  "ramp": 0.5,
+  "eta_li": 0.85,
+  "na2co3_excess": 1.2,
+  "p_na2co3": 200,
+  "P_Li2CO3": 16.65,
+  "pay_li2co3": 0.85,
+  "credit_45x": 0.0,
+  "ppa_premium": 0.01,
+  "re_share": 0.0,
+  "gwp_ru": 2110,
+  "gwp_ir": 14732,
+  "residue_haz": 0,
+  "logKs0_Ni": -16.4,
+  "logKs0_Co": -15.2,
+  "logKs0_Mn": -12.8,
+  "logKs0_Cu": -19.33,
+  "logKs0_Al": -32.7,
+  "logKs0_Fe": -38.8,
+  "logK_MSO4": 2.35
+ },
+ "GWP": {
+  "el_US-RFC": 0.4638077653378899,
+  "el_US": 0.4447883498617097,
+  "el_US-TRE": 0.4358359126948375,
+  "el_US-NPCC": 0.25205898179332464,
+  "el_US-WECC": 0.3757303420587634,
+  "el_SG": 0.5502738189962179,
+  "el_DE": 0.5181499956630748,
+  "el_ID": 1.1482792669841762,
+  "el_wind": 0.013565350008495548,
+  "h2so4": 0.1651750940952681,
+  "h2o2": 2.1280539439881028,
+  "heat_ng": 0.07416864545447693,
+  "naoh": 1.0951280426229824,
+  "na2so4": 0.705388154389517,
+  "water": 0.001199725529699807,
+  "nickel": 16.336247692735917,
+  "titanium": 47.254938602586414,
+  "steel": 4.949854451808022,
+  "copper": 6.6702556622363645,
+  "mo": 16.01079272754155,
+  "platinum": 45286.07481533613,
+  "psu": 8.00282047237063,
+  "ptfe": 128.09611263504897,
+  "pp": 2.2792936360374387,
+  "metalwork": 2.1967742873170377,
+  "residue": 0.006265657186537969,
+  "soda": 0.4589589666604393
+ },
+ "CAT": {
+  "NiEXP": {
+   "name": "Ni expanded mesh, uncoated (incumbent class)",
+   "short": "Ni mesh",
+   "eta10": 220,
+   "b": 106,
+   "demo_h": null,
+   "lab_ph": 2,
+   "substrate": "Ni",
+   "cost_m2": 64,
+   "life_h": 26280,
+   "conf": "B",
+   "verified": "S"
+  },
+  "SSM": {
+   "name": "316 stainless-steel mesh, bare",
+   "short": "SS mesh",
+   "eta10": 462,
+   "b": 110,
+   "demo_h": null,
+   "lab_ph": 2,
+   "substrate": "SS316",
+   "cost_m2": 30,
+   "life_h": 26280,
+   "conf": "B",
+   "verified": "Y"
+  },
+  "NiCoP": {
+   "name": "10Ni@CoP electrodeposited on SS mesh",
+   "short": "Ni@CoP",
+   "eta10": 181,
+   "b": 69,
+   "demo_h": 10,
+   "eta100": 353,
+   "lab_ph": 2,
+   "substrate": "SS316",
+   "cost_m2": 60,
+   "life_h": 2000,
+   "conf": "C",
+   "verified": "Y"
+  },
+  "NiMoP2": {
+   "name": "NiMoP2 nanowire array (600 C) on Ni foam",
+   "short": "NiMoP2",
+   "eta10": 87,
+   "b": 66,
+   "demo_h": 10,
+   "lab_ph": 2,
+   "substrate": "Ni foam",
+   "cost_m2": 122,
+   "life_h": 2000,
+   "conf": "C",
+   "verified": "Y"
+  },
+  "NiMoN": {
+   "name": "Ni-decorated NiMoN nanowire array on Cu foam",
+   "short": "Ni/NiMoN",
+   "eta10": 37,
+   "b": 51,
+   "demo_h": 24,
+   "lab_ph": 1,
+   "substrate": "Cu foam",
+   "cost_m2": 122,
+   "life_h": 2000,
+   "conf": "C",
+   "verified": "Y"
+  },
+  "PWMoO2": {
+   "name": "(P,W)-codoped MoO2 nanoflowers on Ni foam",
+   "short": "(P,W)-MoO2",
+   "eta10": 89,
+   "b": 90,
+   "demo_h": 20,
+   "lab_ph": 2,
+   "substrate": "Ni foam",
+   "cost_m2": 122,
+   "life_h": 2000,
+   "conf": "C",
+   "verified": "Y"
+  },
+  "NiFePC": {
+   "name": "(NixFe1-x)2P@PC/PG (Ni-Fe-P@C)",
+   "short": "Ni-Fe-P@C",
+   "eta10": 79,
+   "b": 92.6,
+   "demo_h": null,
+   "lab_ph": 2,
+   "substrate": "Ni foam",
+   "cost_m2": 140,
+   "life_h": 2000,
+   "conf": "D",
+   "verified": "S"
+  }
+ },
+ "AN": {
+  "MMO": {
+   "name": "Ir-Ru mixed-metal-oxide on Ti mesh (commercial DSA class)",
+   "short": "Ir-Ru MMO/Ti",
+   "eta10": 280,
+   "b": 60,
+   "demo_h": null,
+   "lab_ph": 0,
+   "substrate": "Ti",
+   "sub_cost": 200,
+   "coat": 160,
+   "pgm": "Ir",
+   "life_h": 26280,
+   "conf": "C",
+   "verified": "S"
+  },
+  "RuO2Cl": {
+   "name": "Chloride-stabilised RuO2 grown on Pt-coated Ti felt",
+   "short": "RuO2-Cl/Ti",
+   "eta10": 176,
+   "b": 47.5,
+   "demo_h": 1200,
+   "eta100": 243,
+   "lab_ph": 0,
+   "substrate": "Ti",
+   "sub_cost": 200,
+   "coat": 160,
+   "pgm": "Ru",
+   "pt_coat": true,
+   "life_h": 1200,
+   "conf": "C",
+   "verified": "Y"
+  },
+  "RuO2": {
+   "name": "Commercial RuO2 on Ti",
+   "short": "RuO2/Ti",
+   "eta10": 238,
+   "b": 76.9,
+   "demo_h": 15,
+   "lab_ph": 0,
+   "substrate": "Ti",
+   "sub_cost": 200,
+   "coat": 160,
+   "pgm": "Ru",
+   "life_h": 50,
+   "conf": "C",
+   "verified": "Y"
+  },
+  "NiFePC_an": {
+   "name": "Ni-Fe-P@C (alkaline OER; dissolves in acid)",
+   "short": "Ni-Fe-P@C",
+   "eta10": 217,
+   "b": 40,
+   "demo_h": null,
+   "lab_ph": 2,
+   "substrate": "Ni foam",
+   "sub_cost": 22,
+   "coat": 120,
+   "pgm": null,
+   "life_h": null,
+   "conf": "D",
+   "verified": "S",
+   "acid_ok": false
+  },
+  "PWMoO2_an": {
+   "name": "(P,W)-MoO2 (alkaline OER; dissolves in acid)",
+   "short": "(P,W)-MoO2",
+   "eta10": null,
+   "eta40": 308,
+   "b": 286,
+   "demo_h": 16,
+   "lab_ph": 2,
+   "substrate": "Ni foam",
+   "sub_cost": 22,
+   "coat": 100,
+   "pgm": null,
+   "life_h": null,
+   "conf": "D",
+   "verified": "Y",
+   "acid_ok": false
+  }
+ },
+ "MEM": {
+  "PESPP": {
+   "name": "Porous PES-on-PP separator, 0.05 um (incumbent class)",
+   "short": "Porous PES/PP",
+   "type": "porous",
+   "thick_um": 200,
+   "asr_salt": null,
+   "perm": null,
+   "cost_m2": 60,
+   "life_h": 4000,
+   "ph": [
+    0,
+    14
+   ],
+   "conf": "C"
+  },
+  "HWK9": {
+   "name": "Aemion+ AF3-HWK9-75-X (woven PEEK)",
+   "short": "Aemion+ HWK9-75",
+   "type": "AEM",
+   "thick_um": 75,
+   "asr_salt": 1.1,
+   "asr_koh": 0.19,
+   "perm": 0.93,
+   "cost_m2": 220,
+   "life_h": 8000,
+   "ph": [
+    0,
+    14
+   ],
+   "conf": "B"
+  },
+  "CLF50": {
+   "name": "Aemion+ AF3-CLF9-50-X (PTFE)",
+   "short": "Aemion+ CLF9-50",
+   "type": "AEM",
+   "thick_um": 50,
+   "asr_salt": 0.87,
+   "perm": 0.93,
+   "cost_m2": 220,
+   "life_h": 6000,
+   "ph": [
+    0,
+    14
+   ],
+   "conf": "B"
+  },
+  "CLF25": {
+   "name": "Aemion+ AF3-CLF9-25-X (PTFE)",
+   "short": "Aemion+ CLF9-25",
+   "type": "AEM",
+   "thick_um": 25,
+   "asr_salt": 0.5,
+   "perm": 0.93,
+   "cost_m2": 220,
+   "life_h": 4000,
+   "ph": [
+    0,
+    14
+   ],
+   "conf": "B"
+  },
+  "SUS": {
+   "name": "Sustainion X37-50 Grade T",
+   "short": "Sustainion X37-50",
+   "type": "AEM",
+   "thick_um": 50,
+   "asr_salt": 0.3,
+   "asr_koh": 0.045,
+   "perm": 0.9,
+   "cost_m2": 220,
+   "life_h": 5000,
+   "ph": [
+    2,
+    13
+   ],
+   "conf": "C"
+  },
+  "FAA3": {
+   "name": "Fumasep FAA-3-50 (unreinforced)",
+   "short": "Fumasep FAA-3-50",
+   "type": "AEM",
+   "thick_um": 50,
+   "asr_salt": 0.9,
+   "perm": 0.9,
+   "cost_m2": 150,
+   "life_h": 2000,
+   "ph": [
+    0,
+    14
+   ],
+   "conf": "B"
+  },
+  "N115": {
+   "name": "Nafion 115 (cation-exchange control)",
+   "short": "Nafion 115",
+   "type": "CEM",
+   "thick_um": 127,
+   "asr_salt": 0.52,
+   "perm": 0.45,
+   "cost_m2": 750,
+   "life_h": 26280,
+   "ph": [
+    0,
+    14
+   ],
+   "conf": "C"
+  }
+ },
+ "ACTIVITIES": [
+  {
+   "key": "el_US-RFC",
+   "activity": "market for electricity, medium voltage",
+   "location": "US-RFC",
+   "product": "electricity, medium voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 0.4638077653378899
+  },
+  {
+   "key": "el_US",
+   "activity": "market group for electricity, medium voltage",
+   "location": "US",
+   "product": "electricity, medium voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 0.4447883498617097
+  },
+  {
+   "key": "el_US-TRE",
+   "activity": "market for electricity, medium voltage",
+   "location": "US-TRE",
+   "product": "electricity, medium voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 0.4358359126948375
+  },
+  {
+   "key": "el_US-NPCC",
+   "activity": "market for electricity, medium voltage",
+   "location": "US-NPCC",
+   "product": "electricity, medium voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 0.25205898179332464
+  },
+  {
+   "key": "el_US-WECC",
+   "activity": "market for electricity, medium voltage",
+   "location": "US-WECC",
+   "product": "electricity, medium voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 0.3757303420587634
+  },
+  {
+   "key": "el_SG",
+   "activity": "market for electricity, medium voltage",
+   "location": "SG",
+   "product": "electricity, medium voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 0.5502738189962179
+  },
+  {
+   "key": "el_DE",
+   "activity": "market for electricity, medium voltage",
+   "location": "DE",
+   "product": "electricity, medium voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 0.5181499956630748
+  },
+  {
+   "key": "el_ID",
+   "activity": "market for electricity, medium voltage",
+   "location": "ID",
+   "product": "electricity, medium voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 1.1482792669841762
+  },
+  {
+   "key": "el_wind",
+   "activity": "electricity production, wind, 1-3MW turbine, onshore",
+   "location": "US-RFC",
+   "product": "electricity, high voltage",
+   "unit": "kWh",
+   "sign": 1,
+   "gwp100": 0.013565350008495548
+  },
+  {
+   "key": "h2so4",
+   "activity": "market for sulfuric acid",
+   "location": "RoW",
+   "product": "sulfuric acid",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 0.1651750940952681
+  },
+  {
+   "key": "h2o2",
+   "activity": "market for hydrogen peroxide, without water, in 50% solution state",
+   "location": "RoW",
+   "product": "hydrogen peroxide, without water, in 50% solution state",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 2.1280539439881028
+  },
+  {
+   "key": "heat_ng",
+   "activity": "heat production, natural gas, at industrial furnace >100kW",
+   "location": "RoW",
+   "product": "heat, district or industrial, natural gas",
+   "unit": "MJ",
+   "sign": 1,
+   "gwp100": 0.07416864545447693
+  },
+  {
+   "key": "naoh",
+   "activity": "market for sodium hydroxide, without water, in 50% solution state",
+   "location": "US",
+   "product": "sodium hydroxide, without water, in 50% solution state",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 1.0951280426229824
+  },
+  {
+   "key": "na2so4",
+   "activity": "market for sodium sulfate, anhydrite",
+   "location": "RoW",
+   "product": "sodium sulfate, anhydrite",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 0.705388154389517
+  },
+  {
+   "key": "water",
+   "activity": "market for tap water",
+   "location": "RoW",
+   "product": "tap water",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 0.001199725529699807
+  },
+  {
+   "key": "nickel",
+   "activity": "market for nickel, class 1",
+   "location": "GLO",
+   "product": "nickel, class 1",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 16.336247692735917
+  },
+  {
+   "key": "titanium",
+   "activity": "market for titanium",
+   "location": "GLO",
+   "product": "titanium",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 47.254938602586414
+  },
+  {
+   "key": "steel",
+   "activity": "market for steel, chromium steel 18/8",
+   "location": "GLO",
+   "product": "steel, chromium steel 18/8",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 4.949854451808022
+  },
+  {
+   "key": "copper",
+   "activity": "market for copper, cathode",
+   "location": "GLO",
+   "product": "copper, cathode",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 6.6702556622363645
+  },
+  {
+   "key": "mo",
+   "activity": "market for molybdenum",
+   "location": "GLO",
+   "product": "molybdenum",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 16.01079272754155
+  },
+  {
+   "key": "platinum",
+   "activity": "market for platinum",
+   "location": "GLO",
+   "product": "platinum",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 45286.07481533613
+  },
+  {
+   "key": "psu",
+   "activity": "market for polysulfone",
+   "location": "GLO",
+   "product": "polysulfone",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 8.00282047237063
+  },
+  {
+   "key": "ptfe",
+   "activity": "market for tetrafluoroethylene film, on glass",
+   "location": "GLO",
+   "product": "tetrafluoroethylene film, on glass",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 128.09611263504897
+  },
+  {
+   "key": "pp",
+   "activity": "market for polypropylene, granulate",
+   "location": "RNA",
+   "product": "polypropylene, granulate",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 2.2792936360374387
+  },
+  {
+   "key": "metalwork",
+   "activity": "market for metal working, average for metal product manufacturing",
+   "location": "GLO",
+   "product": "metal working, average for metal product manufacturing",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 2.1967742873170377
+  },
+  {
+   "key": "residue",
+   "activity": "treatment of waste paint, inert material landfill",
+   "location": "RoW",
+   "product": "waste paint",
+   "unit": "kg",
+   "sign": -1,
+   "gwp100": 0.006265657186537969
+  },
+  {
+   "key": "soda",
+   "activity": "market for soda ash, light",
+   "location": "RoW",
+   "product": "soda ash, light",
+   "unit": "kg",
+   "sign": 1,
+   "gwp100": 0.4589589666604393
+  }
+ ],
+ "INDICATORS": [
+  [
+   "Environmental Prices",
+   "Freshwater ecotoxicity",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Particulate matter formation",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Water depletion",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Freshwater eutrophication",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Climate change",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Human toxicity",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Marine ecotoxicity",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Fossil depletion",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Metal depletion",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Agricultural land occupation",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Terrestrial acidification",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Ionising radiation",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Urban land occupation",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Terrestrial ecotoxicity",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Marine eutrophication",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Photochemical oxidant formation",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Ozone depletion",
+   null
+  ],
+  [
+   "Environmental Prices",
+   "Natural land transformation",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Land use",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Marine ecotoxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Terrestrial ecotoxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Freshwater eutrophication",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Ionizing radiation",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Human carcinogenic toxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Ozone formation, Terrestrial ecosystems",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Terrestrial acidification",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Stratospheric ozone depletion",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Freshwater ecotoxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Fossil resource scarcity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Marine eutrophication",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Fine particulate matter formation",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Water consumption",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Human non-carcinogenic toxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Global warming",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Mineral resource scarcity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Midpoint (H)",
+   "Ozone formation, Human health",
+   null
+  ],
+  [
+   "Cumulative Energy Demand (LHV)",
+   "Non renewable, fossil",
+   null
+  ],
+  [
+   "Cumulative Energy Demand (LHV)",
+   "Renewable, wind, solar, geothe",
+   null
+  ],
+  [
+   "Cumulative Energy Demand (LHV)",
+   "Non-renewable, biomass",
+   null
+  ],
+  [
+   "Cumulative Energy Demand (LHV)",
+   "Non-renewable, nuclear",
+   null
+  ],
+  [
+   "Cumulative Energy Demand (LHV)",
+   "Renewable, water",
+   null
+  ],
+  [
+   "Cumulative Energy Demand (LHV)",
+   "Renewable, biomass",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Photochemical oxidation (low NOx)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Marine sediment ecotox. 500a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Marine aquatic ecotox. 100a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Photochemical oxidation (MOIR, high NOx)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Abiotic depletion (elem., reserve base)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Lower limit of net global warming",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Photochem. oxid. (MIR, very high NOx)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Upper limit of net global warming",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Photochem. oxid. (incl. NMVOC av.)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Marine aquatic ecotox. 500a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ozone layer depletion 30a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Malodorous air",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Marine sediment ecotox. 100a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ozone layer depletion 20a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Acidification (fate not incl.)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Mar. aq. ecotox. (PAH, Xylene & NMVOC av",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Abiotic depletion (elem., econ. reserve)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Human toxicity 500a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Terrestrial ecotoxicity 100a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ozone layer depletion 5a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Photochem. oxid. (incl. NOx & NMVOC av.)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Fw. aq. ecot.  (PAH, Xylene & NMVOC av.)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Human tox. (incl. PAH, Xylene & NMVOC av",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Freshwater sediment ecotox. infinite",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ozone layer depletion 40a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Freshwater aquatic ecotox. 20a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Global warming 500a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Terr. ecotox. (PAH, Xylene & NMVOC av.)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Human toxicity 20a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Freshwater sediment ecotox. 500a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Eutrophication (incl. fate)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Human toxicity 100a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ozone layer depletion 25a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ozone layer depletion 10a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Freshwater sediment ecotox. 100a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Land competition",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Terrestrial ecotoxicity 20a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ionising radiation",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Marine sediment ecotox. infinite",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Photochemical oxidation (EBIR, low NOx)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Terrestrial ecotoxicity 500a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ozone layer depletion 15a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Marine sediment ecotox. 20a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Freshwater aquatic ecotox. 100a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Marine aquatic ecotox. 20a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Freshwater aquatic ecotox. 500a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Ozone layer depletion (incl. NMVOC av.)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Freshwater sediment ecotox. 20a",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Global warming 100a (incl. NMVOC av.)",
+   null
+  ],
+  [
+   "CML-IA non-baseline",
+   "Global warming 20a",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Human carcinogenic toxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Human non-carcinogenic toxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Marine ecotoxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Terrestrial acidification",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Water consumption, Human health",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Ozone formation, Human health",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Water consumption, Terrestrial ecosystem",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Freshwater eutrophication",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Global warming, Terrestrial ecosystems",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Freshwater ecotoxicity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Fine particulate matter formation",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Marine eutrophication",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Land use",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Water consumption, Aquatic ecosystems",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Fossil resource scarcity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Ionizing radiation",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Global warming, Human health",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Mineral resource scarcity",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Stratospheric ozone depletion",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Global warming, Freshwater ecosystems",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Ozone formation, Terrestrial ecosystems",
+   null
+  ],
+  [
+   "ReCiPe 2016 Endpoint (H)",
+   "Terrestrial ecotoxicity",
+   null
+  ],
+  [
+   "IPCC 2013 GWP 100a",
+   "IPCC GWP 100a",
+   null
+  ],
+  [
+   "USEtox 2 (recommended only)",
+   "Human toxicity, non-cancer",
+   null
+  ],
+  [
+   "USEtox 2 (recommended only)",
+   "Freshwater ecotoxicity",
+   null
+  ],
+  [
+   "USEtox 2 (recommended only)",
+   "Human toxicity, cancer",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Human toxicity, cancer - inorganics",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Photochemical ozone formation",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Climate change - Land use and LU change",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Ionising radiation",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Human toxicity, non-cancer - organics",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Resource use, fossils",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Ecotoxicity, freshwater - inorganics",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Eutrophication, marine",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Human toxicity, non-cancer",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Ecotoxicity, freshwater - metals",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Climate change",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Resource use, minerals and metals",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Ozone depletion",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Human toxicity, cancer - metals",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Human toxicity, cancer - organics",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Ecotoxicity, freshwater - organics",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Eutrophication, terrestrial",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Climate change - Biogenic",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Land use",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Ecotoxicity, freshwater",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Human toxicity, cancer",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Eutrophication, freshwater",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Human toxicity, non-cancer - inorganics",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Human toxicity, non-cancer - metals",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Climate change - Fossil",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Particulate matter",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Water use",
+   null
+  ],
+  [
+   "EF 3.0 Method (adapted)",
+   "Acidification",
+   null
+  ],
+  [
+   "Cumulative Energy Demand",
+   "Renewable, water",
+   null
+  ],
+  [
+   "Cumulative Energy Demand",
+   "Renewable, wind, solar, geothe",
+   null
+  ],
+  [
+   "Cumulative Energy Demand",
+   "Non-renewable, biomass",
+   null
+  ],
+  [
+   "Cumulative Energy Demand",
+   "Renewable, biomass",
+   null
+  ],
+  [
+   "Cumulative Energy Demand",
+   "Non renewable, fossil",
+   null
+  ],
+  [
+   "Cumulative Energy Demand",
+   "Non-renewable, nuclear",
+   null
+  ],
+  [
+   "AWARE",
+   "Water use",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Ozone layer depletion (ODP)",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Human toxicity",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Fresh water aquatic ecotox.",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Eutrophication",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Marine aquatic ecotoxicity",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Abiotic depletion (fossil fuels)",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Abiotic depletion",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Global warming (GWP100a)",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Acidification",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Photochemical oxidation",
+   null
+  ],
+  [
+   "CML-IA baseline",
+   "Terrestrial ecotoxicity",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "natural land transformation - NLTP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "urban land occupation - ULOP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "freshwater eutrophication - FEP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "human toxicity - HTPinf",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "ozone depletion - ODPinf",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "marine ecotoxicity - METPinf",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "ionising radiation - IRP_HE",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "terrestrial ecotoxicity - TETPinf",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "marine eutrophication - MEP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "water depletion - WDP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "metal depletion - MDP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "photochemical oxidant formation - POFP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "fossil depletion - FDP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "terrestrial acidification - TAP100",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "particulate matter formation - PMFP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "agricultural land occupation - ALOP",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "freshwater ecotoxicity - FETPinf",
+   null
+  ],
+  [
+   "ei -  ReCiPe Midpoint (H)",
+   "climate change - GWP100",
+   null
+  ],
+  [
+   "IPCC 2021 GWP100 (AR6)",
+   "climate change: GWP100",
+   "kg CO2-Eq"
+  ]
+ ]
+}

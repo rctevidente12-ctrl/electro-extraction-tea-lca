@@ -1,0 +1,1265 @@
+[
+{
+"id": "S01",
+"group": "A. Base designs",
+"name": "Chemical precipitation with NaOH (HP), 3,000 t/yr",
+"design": {
+"route": "HP"
+},
+"overrides": {}
+},
+{
+"id": "S02",
+"group": "A. Base designs",
+"name": "Electro-extraction, reference stack (Ni mesh / Ir-Ru MMO / Aemion+ HWK9)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S03",
+"group": "A. Base designs",
+"name": "Electro-extraction, porous PES/PP separator (incumbent class)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "PESPP"
+},
+"overrides": {}
+},
+{
+"id": "S04",
+"group": "A. Base designs",
+"name": "Electro-extraction, 2025 recommended stack (Ni/NiMoN / RuO2-Cl / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "NiMoN",
+"anode": "RuO2Cl",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S05",
+"group": "B. Cathode",
+"name": "Cathode SS mesh (with MMO / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "SSM",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S06",
+"group": "B. Cathode",
+"name": "Cathode Ni@CoP (with MMO / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "NiCoP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S07",
+"group": "B. Cathode",
+"name": "Cathode NiMoP2 (with MMO / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "NiMoP2",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S08",
+"group": "B. Cathode",
+"name": "Cathode Ni/NiMoN (with MMO / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "NiMoN",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S09",
+"group": "B. Cathode",
+"name": "Cathode (P,W)-MoO2 (with MMO / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "PWMoO2",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S10",
+"group": "B. Cathode",
+"name": "Cathode Ni-Fe-P@C (with MMO / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "NiFePC",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S11",
+"group": "C. Anode",
+"name": "Anode RuO2-Cl/Ti (with Ni mesh / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "RuO2Cl",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S12",
+"group": "C. Anode",
+"name": "Anode RuO2/Ti (with Ni mesh / HWK9)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "RuO2",
+"membrane": "HWK9"
+},
+"overrides": {}
+},
+{
+"id": "S13",
+"group": "D. Membrane",
+"name": "Membrane Aemion+ CLF9-50",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "CLF50"
+},
+"overrides": {}
+},
+{
+"id": "S14",
+"group": "D. Membrane",
+"name": "Membrane Aemion+ CLF9-25",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "CLF25"
+},
+"overrides": {}
+},
+{
+"id": "S15",
+"group": "D. Membrane",
+"name": "Membrane Sustainion X37-50",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "SUS"
+},
+"overrides": {}
+},
+{
+"id": "S16",
+"group": "D. Membrane",
+"name": "Membrane Fumasep FAA-3-50",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "FAA3"
+},
+"overrides": {}
+},
+{
+"id": "S17",
+"group": "D. Membrane",
+"name": "Membrane Nafion 115",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "N115"
+},
+"overrides": {}
+},
+{
+"id": "S18",
+"group": "E. Operation",
+"name": "Current density 20 mA/cm2",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"j": 20
+}
+},
+{
+"id": "S19",
+"group": "E. Operation",
+"name": "Current density 100 mA/cm2",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"j": 100
+}
+},
+{
+"id": "S20",
+"group": "E. Operation",
+"name": "Current density 150 mA/cm2",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"j": 150
+}
+},
+{
+"id": "S21",
+"group": "E. Operation",
+"name": "Narrow-gap cell (1.5 / 1.0 mm)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"gap_c": 1.5,
+"gap_a": 1.0
+}
+},
+{
+"id": "S22",
+"group": "E. Operation",
+"name": "Catholyte pH 9.5 (full Mn precipitation)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"pH_cath": 9.5
+}
+},
+{
+"id": "S23",
+"group": "E. Operation",
+"name": "Low residual free acid (0.10 M H+)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"H_free": 0.1
+}
+},
+{
+"id": "S24",
+"group": "E. Operation",
+"name": "Low residual free acid, chemical route",
+"design": {
+"route": "HP"
+},
+"overrides": {
+"H_free": 0.1
+}
+},
+{
+"id": "S25",
+"group": "E. Operation",
+"name": "Acid reuse 95%",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"r_acid": 0.95
+}
+},
+{
+"id": "S26",
+"group": "E. Operation",
+"name": "No acid reuse",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"r_acid": 0.0
+}
+},
+{
+"id": "S27",
+"group": "F. Energy and location",
+"name": "EE, US average grid",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid": "el_US"
+},
+"overrides": {}
+},
+{
+"id": "S28",
+"group": "F. Energy and location",
+"name": "HP, US average grid",
+"design": {
+"route": "HP",
+"grid": "el_US"
+},
+"overrides": {}
+},
+{
+"id": "S29",
+"group": "F. Energy and location",
+"name": "EE, Texas (ERCOT) grid",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid": "el_US-TRE"
+},
+"overrides": {}
+},
+{
+"id": "S30",
+"group": "F. Energy and location",
+"name": "HP, Texas (ERCOT) grid",
+"design": {
+"route": "HP",
+"grid": "el_US-TRE"
+},
+"overrides": {}
+},
+{
+"id": "S31",
+"group": "F. Energy and location",
+"name": "EE, New York/New England grid",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid": "el_US-NPCC"
+},
+"overrides": {}
+},
+{
+"id": "S32",
+"group": "F. Energy and location",
+"name": "HP, New York/New England grid",
+"design": {
+"route": "HP",
+"grid": "el_US-NPCC"
+},
+"overrides": {}
+},
+{
+"id": "S33",
+"group": "F. Energy and location",
+"name": "EE, Western US grid",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid": "el_US-WECC"
+},
+"overrides": {}
+},
+{
+"id": "S34",
+"group": "F. Energy and location",
+"name": "HP, Western US grid",
+"design": {
+"route": "HP",
+"grid": "el_US-WECC"
+},
+"overrides": {}
+},
+{
+"id": "S35",
+"group": "F. Energy and location",
+"name": "EE, Singapore grid",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid": "el_SG"
+},
+"overrides": {}
+},
+{
+"id": "S36",
+"group": "F. Energy and location",
+"name": "HP, Singapore grid",
+"design": {
+"route": "HP",
+"grid": "el_SG"
+},
+"overrides": {}
+},
+{
+"id": "S37",
+"group": "F. Energy and location",
+"name": "EE, German grid",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid": "el_DE"
+},
+"overrides": {}
+},
+{
+"id": "S38",
+"group": "F. Energy and location",
+"name": "HP, German grid",
+"design": {
+"route": "HP",
+"grid": "el_DE"
+},
+"overrides": {}
+},
+{
+"id": "S39",
+"group": "F. Energy and location",
+"name": "EE, Indonesian grid",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid": "el_ID"
+},
+"overrides": {}
+},
+{
+"id": "S40",
+"group": "F. Energy and location",
+"name": "HP, Indonesian grid",
+"design": {
+"route": "HP",
+"grid": "el_ID"
+},
+"overrides": {}
+},
+{
+"id": "S41",
+"group": "F. Energy and location",
+"name": "EE, 100% wind PPA",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"re_share": 1.0
+}
+},
+{
+"id": "S42",
+"group": "F. Energy and location",
+"name": "HP, 100% wind PPA",
+"design": {
+"route": "HP"
+},
+"overrides": {
+"re_share": 1.0
+}
+},
+{
+"id": "S43",
+"group": "F. Energy and location",
+"name": "EE, electricity 0.06 USD/kWh",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"p_el": 0.06
+}
+},
+{
+"id": "S44",
+"group": "F. Energy and location",
+"name": "EE, electricity 0.15 USD/kWh",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"p_el": 0.15
+}
+},
+{
+"id": "S45",
+"group": "F. Energy and location",
+"name": "EE, Singapore grid and tariff",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid": "el_SG"
+},
+"overrides": {
+"p_el": 0.2
+}
+},
+{
+"id": "S46",
+"group": "F. Energy and location",
+"name": "HP, Singapore grid and tariff",
+"design": {
+"route": "HP",
+"grid": "el_SG"
+},
+"overrides": {
+"p_el": 0.2
+}
+},
+{
+"id": "S47",
+"group": "G. Scale",
+"name": "EE, 1,000 t/yr",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"M_bm": 1000
+}
+},
+{
+"id": "S48",
+"group": "G. Scale",
+"name": "HP, 1,000 t/yr",
+"design": {
+"route": "HP"
+},
+"overrides": {
+"M_bm": 1000
+}
+},
+{
+"id": "S49",
+"group": "G. Scale",
+"name": "EE, 10,000 t/yr",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"M_bm": 10000
+}
+},
+{
+"id": "S50",
+"group": "G. Scale",
+"name": "HP, 10,000 t/yr",
+"design": {
+"route": "HP"
+},
+"overrides": {
+"M_bm": 10000
+}
+},
+{
+"id": "S51",
+"group": "G. Scale",
+"name": "EE, 30,000 t/yr",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"M_bm": 30000
+}
+},
+{
+"id": "S52",
+"group": "G. Scale",
+"name": "HP, 30,000 t/yr",
+"design": {
+"route": "HP"
+},
+"overrides": {
+"M_bm": 30000
+}
+},
+{
+"id": "S53",
+"group": "H. Market and finance",
+"name": "HP, NaOH 760 USD/t",
+"design": {
+"route": "HP"
+},
+"overrides": {
+"p_naoh": 760
+}
+},
+{
+"id": "S54",
+"group": "H. Market and finance",
+"name": "HP, NaOH 358 USD/t",
+"design": {
+"route": "HP"
+},
+"overrides": {
+"p_naoh": 358
+}
+},
+{
+"id": "S55",
+"group": "H. Market and finance",
+"name": "EE, metals high (Ni 20, Co 70 USD/kg)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"P_Ni": 20.0,
+"P_Co": 70.0
+}
+},
+{
+"id": "S56",
+"group": "H. Market and finance",
+"name": "EE, metals low (Ni 12, Co 33 USD/kg)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"P_Ni": 12.0,
+"P_Co": 33.0
+}
+},
+{
+"id": "S57",
+"group": "H. Market and finance",
+"name": "EE, black-mass payable 45%",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"pay_bm": 0.45
+}
+},
+{
+"id": "S58",
+"group": "H. Market and finance",
+"name": "EE, 45X credit 10%",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"credit_45x": 0.1
+}
+},
+{
+"id": "S59",
+"group": "H. Market and finance",
+"name": "EE, discount rate 6%",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"r": 0.06
+}
+},
+{
+"id": "S60",
+"group": "H. Market and finance",
+"name": "EE, discount rate 12%",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"r": 0.12
+}
+},
+{
+"id": "S61",
+"group": "H. Market and finance",
+"name": "EE, capital -30% (Class 4 low)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"C_ref": 30.799999999999997,
+"c_frame_m2": 210
+}
+},
+{
+"id": "S62",
+"group": "H. Market and finance",
+"name": "EE, capital +50% (Class 4 high)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9"
+},
+"overrides": {
+"C_ref": 66.0,
+"c_frame_m2": 450
+}
+},
+{
+"id": "S63",
+"group": "H. Market and finance",
+"name": "EE, by-product H2 sold (1.5 USD/kg)",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"sell_h2": true
+},
+"overrides": {}
+},
+{
+"id": "S64",
+"group": "J. Lithium recovery",
+"name": "HP + Li2CO3 recovery",
+"design": {
+"route": "HP",
+"li_rec": true
+},
+"overrides": {}
+},
+{
+"id": "S65",
+"group": "J. Lithium recovery",
+"name": "EE + Li2CO3 recovery",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"li_rec": true
+},
+"overrides": {}
+},
+{
+"id": "S66",
+"group": "J. Lithium recovery",
+"name": "EE + Li2CO3, 10,000 t/yr",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"li_rec": true
+},
+"overrides": {
+"M_bm": 10000
+}
+},
+{
+"id": "S67",
+"group": "J. Lithium recovery",
+"name": "HP + Li2CO3, 10,000 t/yr",
+"design": {
+"route": "HP",
+"li_rec": true
+},
+"overrides": {
+"M_bm": 10000
+}
+},
+{
+"id": "S68",
+"group": "J. Lithium recovery",
+"name": "EE + Li2CO3, 10,000 t/yr, black-mass payable 50%",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"li_rec": true
+},
+"overrides": {
+"M_bm": 10000,
+"pay_bm": 0.5
+}
+},
+{
+"id": "S69",
+"group": "J. Lithium recovery",
+"name": "EE optimised stack + Li2CO3, 10,000 t/yr, payable 50%, wind PPA",
+"design": {
+"route": "EE",
+"cathode": "NiMoN",
+"anode": "MMO",
+"membrane": "HWK9",
+"li_rec": true
+},
+"overrides": {
+"M_bm": 10000,
+"pay_bm": 0.5,
+"j": 100,
+"re_share": 1.0
+}
+},
+{
+"id": "S70",
+"group": "I. Prospective",
+"name": "HP, Reference 2030",
+"design": {
+"route": "HP",
+"grid_scale": 0.923635385856413
+},
+"overrides": {
+"c_frame_m2": 289.6468,
+"c_rect_kw": 193.0979,
+"k_mem_cost": 0.9655,
+"k_cat_cost": 0.9655,
+"k_an_cost": 0.9655,
+"life_scale_c": 1.0,
+"life_scale_a": 1.0,
+"life_scale_m": 1.0,
+"tau_alk": 1.5
+}
+},
+{
+"id": "S71",
+"group": "I. Prospective",
+"name": "EE-ref, Reference 2030",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.923635385856413
+},
+"overrides": {
+"c_frame_m2": 289.6468,
+"c_rect_kw": 193.0979,
+"k_mem_cost": 0.9655,
+"k_cat_cost": 0.9655,
+"k_an_cost": 0.9655,
+"life_scale_c": 1.0,
+"life_scale_a": 1.0,
+"life_scale_m": 1.0,
+"tau_alk": 1.5
+}
+},
+{
+"id": "S72",
+"group": "I. Prospective",
+"name": "HP, Reference 2040",
+"design": {
+"route": "HP",
+"grid_scale": 0.732723850497446
+},
+"overrides": {
+"c_frame_m2": 265.3002,
+"c_rect_kw": 176.8668,
+"k_mem_cost": 0.8843,
+"k_cat_cost": 0.8843,
+"k_an_cost": 0.8843,
+"life_scale_c": 1.0,
+"life_scale_a": 1.0,
+"life_scale_m": 1.0,
+"tau_alk": 1.5
+}
+},
+{
+"id": "S73",
+"group": "I. Prospective",
+"name": "EE-ref, Reference 2040",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.732723850497446
+},
+"overrides": {
+"c_frame_m2": 265.3002,
+"c_rect_kw": 176.8668,
+"k_mem_cost": 0.8843,
+"k_cat_cost": 0.8843,
+"k_an_cost": 0.8843,
+"life_scale_c": 1.0,
+"life_scale_a": 1.0,
+"life_scale_m": 1.0,
+"tau_alk": 1.5
+}
+},
+{
+"id": "S74",
+"group": "I. Prospective",
+"name": "HP, Reference 2050",
+"design": {
+"route": "HP",
+"grid_scale": 0.541812315138478
+},
+"overrides": {
+"c_frame_m2": 243.0,
+"c_rect_kw": 162.0,
+"k_mem_cost": 0.81,
+"k_cat_cost": 0.81,
+"k_an_cost": 0.81,
+"life_scale_c": 1.0,
+"life_scale_a": 1.0,
+"life_scale_m": 1.0,
+"tau_alk": 1.5
+}
+},
+{
+"id": "S75",
+"group": "I. Prospective",
+"name": "EE-ref, Reference 2050",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.541812315138478
+},
+"overrides": {
+"c_frame_m2": 243.0,
+"c_rect_kw": 162.0,
+"k_mem_cost": 0.81,
+"k_cat_cost": 0.81,
+"k_an_cost": 0.81,
+"life_scale_c": 1.0,
+"life_scale_a": 1.0,
+"life_scale_m": 1.0,
+"tau_alk": 1.5
+}
+},
+{
+"id": "S76",
+"group": "I. Prospective",
+"name": "HP, Mid-case 2030",
+"design": {
+"route": "HP",
+"grid_scale": 0.872725643094022
+},
+"overrides": {
+"c_frame_m2": 269.1951,
+"c_rect_kw": 179.4634,
+"k_mem_cost": 0.8973,
+"k_cat_cost": 0.8973,
+"k_an_cost": 0.8973,
+"life_scale_c": 1.1,
+"life_scale_a": 1.1,
+"life_scale_m": 1.1,
+"tau_alk": 1.475
+}
+},
+{
+"id": "S77",
+"group": "I. Prospective",
+"name": "EE-ref, Mid-case 2030",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.872725643094022
+},
+"overrides": {
+"c_frame_m2": 269.1951,
+"c_rect_kw": 179.4634,
+"k_mem_cost": 0.8973,
+"k_cat_cost": 0.8973,
+"k_an_cost": 0.8973,
+"life_scale_c": 1.1,
+"life_scale_a": 1.1,
+"life_scale_m": 1.1,
+"tau_alk": 1.475
+}
+},
+{
+"id": "S78",
+"group": "I. Prospective",
+"name": "HP, Mid-case 2040",
+"design": {
+"route": "HP",
+"grid_scale": 0.554539750829076
+},
+"overrides": {
+"c_frame_m2": 205.3204,
+"c_rect_kw": 136.8803,
+"k_mem_cost": 0.6844,
+"k_cat_cost": 0.6844,
+"k_an_cost": 0.6844,
+"life_scale_c": 1.35,
+"life_scale_a": 1.35,
+"life_scale_m": 1.35,
+"tau_alk": 1.4125
+}
+},
+{
+"id": "S79",
+"group": "I. Prospective",
+"name": "EE-ref, Mid-case 2040",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.554539750829076
+},
+"overrides": {
+"c_frame_m2": 205.3204,
+"c_rect_kw": 136.8803,
+"k_mem_cost": 0.6844,
+"k_cat_cost": 0.6844,
+"k_an_cost": 0.6844,
+"life_scale_c": 1.35,
+"life_scale_a": 1.35,
+"life_scale_m": 1.35,
+"tau_alk": 1.4125
+}
+},
+{
+"id": "S80",
+"group": "I. Prospective",
+"name": "HP, Mid-case 2050",
+"design": {
+"route": "HP",
+"grid_scale": 0.23635385856413
+},
+"overrides": {
+"c_frame_m2": 156.6019,
+"c_rect_kw": 104.4012,
+"k_mem_cost": 0.522,
+"k_cat_cost": 0.522,
+"k_an_cost": 0.522,
+"life_scale_c": 1.6,
+"life_scale_a": 1.6,
+"life_scale_m": 1.6,
+"tau_alk": 1.35
+}
+},
+{
+"id": "S81",
+"group": "I. Prospective",
+"name": "EE-ref, Mid-case 2050",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.23635385856413
+},
+"overrides": {
+"c_frame_m2": 156.6019,
+"c_rect_kw": 104.4012,
+"k_mem_cost": 0.522,
+"k_cat_cost": 0.522,
+"k_an_cost": 0.522,
+"life_scale_c": 1.6,
+"life_scale_a": 1.6,
+"life_scale_m": 1.6,
+"tau_alk": 1.35
+}
+},
+{
+"id": "S82",
+"group": "I. Prospective",
+"name": "HP, Deep decarbonisation 2030",
+"design": {
+"route": "HP",
+"grid_scale": 0.841624092497983
+},
+"overrides": {
+"c_frame_m2": 240.0,
+"c_rect_kw": 160.0,
+"k_mem_cost": 0.8,
+"k_cat_cost": 0.8,
+"k_an_cost": 0.8,
+"life_scale_c": 1.1667,
+"life_scale_a": 1.1667,
+"life_scale_m": 1.1667,
+"tau_alk": 1.4583
+}
+},
+{
+"id": "S83",
+"group": "I. Prospective",
+"name": "EE-ref, Deep decarbonisation 2030",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.841624092497983
+},
+"overrides": {
+"c_frame_m2": 240.0,
+"c_rect_kw": 160.0,
+"k_mem_cost": 0.8,
+"k_cat_cost": 0.8,
+"k_an_cost": 0.8,
+"life_scale_c": 1.1667,
+"life_scale_a": 1.1667,
+"life_scale_m": 1.1667,
+"tau_alk": 1.4583
+}
+},
+{
+"id": "S84",
+"group": "I. Prospective",
+"name": "HP, Deep decarbonisation 2040",
+"design": {
+"route": "HP",
+"grid_scale": 0.445684323742942
+},
+"overrides": {
+"c_frame_m2": 137.384,
+"c_rect_kw": 91.5893,
+"k_mem_cost": 0.4579,
+"k_cat_cost": 0.4579,
+"k_an_cost": 0.4579,
+"life_scale_c": 1.5833,
+"life_scale_a": 1.5833,
+"life_scale_m": 1.5833,
+"tau_alk": 1.3542
+}
+},
+{
+"id": "S85",
+"group": "I. Prospective",
+"name": "EE-ref, Deep decarbonisation 2040",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.445684323742942
+},
+"overrides": {
+"c_frame_m2": 137.384,
+"c_rect_kw": 91.5893,
+"k_mem_cost": 0.4579,
+"k_cat_cost": 0.4579,
+"k_an_cost": 0.4579,
+"life_scale_c": 1.5833,
+"life_scale_a": 1.5833,
+"life_scale_m": 1.5833,
+"tau_alk": 1.3542
+}
+},
+{
+"id": "S86",
+"group": "I. Prospective",
+"name": "HP, Deep decarbonisation 2050",
+"design": {
+"route": "HP",
+"grid_scale": 0.0497445549879
+},
+"overrides": {
+"c_frame_m2": 78.6432,
+"c_rect_kw": 52.4288,
+"k_mem_cost": 0.2621,
+"k_cat_cost": 0.2621,
+"k_an_cost": 0.2621,
+"life_scale_c": 2.0,
+"life_scale_a": 2.0,
+"life_scale_m": 2.0,
+"tau_alk": 1.25
+}
+},
+{
+"id": "S87",
+"group": "I. Prospective",
+"name": "EE-ref, Deep decarbonisation 2050",
+"design": {
+"route": "EE",
+"cathode": "NiEXP",
+"anode": "MMO",
+"membrane": "HWK9",
+"grid_scale": 0.0497445549879
+},
+"overrides": {
+"c_frame_m2": 78.6432,
+"c_rect_kw": 52.4288,
+"k_mem_cost": 0.2621,
+"k_cat_cost": 0.2621,
+"k_an_cost": 0.2621,
+"life_scale_c": 2.0,
+"life_scale_a": 2.0,
+"life_scale_m": 2.0,
+"tau_alk": 1.25
+}
+}
+]
