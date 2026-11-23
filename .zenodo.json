@@ -1,0 +1,26 @@
+{
+ "title": "Electrogenerated base versus caustic soda for battery black mass: TEA-LCA model code",
+ "upload_type": "software",
+ "version": "1.0.0",
+ "description": "Re-implemented process, cost and life cycle model and all analysis scripts (scenarios, enumeration and Pareto fronts, Monte Carlo, Morris and Sobol' analyses, stochastic cash flows, NSGA-II, surrogates, figures) for the manuscript 'Electrogenerated base versus caustic soda for recovering nickel, cobalt and manganese from battery black mass: coupled techno-economic and life cycle assessment with Pareto-based materials selection under uncertainty', submitted to Sustainable Science and Innovation.",
+ "creators": [
+  {
+   "name": "Evidente, Ralph Carlo",
+   "affiliation": "Technical University of Denmark"
+  },
+  {
+   "name": "Almendrala, Michelle",
+   "affiliation": "Mapúa University"
+  }
+ ],
+ "license": "MIT",
+ "keywords": [
+  "battery recycling",
+  "black mass",
+  "mixed hydroxide precipitate",
+  "electrochemical",
+  "techno-economic assessment",
+  "life cycle assessment",
+  "Pareto optimisation"
+ ]
+}
