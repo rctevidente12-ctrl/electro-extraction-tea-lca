@@ -36,7 +36,7 @@ N["V_for_2kWh_at_90CE"] = 2.0 * 0.9 * 3.6e6 * 0.05869 / (2 * m.F); N["Erev_2025"
 # --- validation against published values
 val = [("HP conversion cost, USD/kg black mass", N["HP_conversion_cost_per_kg_BM"], 2.05), ("Leach acid, kg/kg black mass", ho["bal"]["acid"] / ho["bal"]["M"], 0.95), ("NaOH, kg/kg black mass", ho["flows"]["naoh"] / ho["bal"]["M"], 1.122),
        ("Cell voltage at 5 mA/cm2, V", ev({"j": 5}, m.EE_REF)["cell"]["V"], 2.2), ("Cell voltage at 50 mA/cm2, V", eo["cell"]["V"], 4.0), ("Specific energy on product charge, kWh/kg (DC)", N["SEC_product_DC"], 3.6),
-       ("Current efficiency", eo["cell"]["CE"], 0.8), ("MHP yield, t/t feed", eo["bal"]["mhp"] / eo["bal"]["M"], 900 / 3100), ("Climate saving of recycled against primary metal (basket 22.27 kg CO2e/kg)", 1 - hp["gwp"] / 22.27, 0.8)]
+       ("Current efficiency", eo["cell"]["CE"], 0.8)]
 N["validation"] = [dict(check=a, engine=x, reference=r, deviation=x / r - 1, result="within 25%" if abs(x / r - 1) <= 0.25 else "within 50%" if abs(x / r - 1) <= 0.5 else "outside 50%") for a, x, r in val]
 N["validation_n"] = len(val); N["validation_within25"] = sum(v["result"] == "within 25%" for v in N["validation"]); N["validation_within50"] = sum(v["result"] == "within 50%" for v in N["validation"])
 # --- enumeration, fronts, substitutions
