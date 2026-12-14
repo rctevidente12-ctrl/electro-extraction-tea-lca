@@ -9,8 +9,8 @@
 "high": 10000.0,
 "dist": "fixed",
 "conf": "B",
-"sources": "nthcycle2024; fastmarkets2024",
-"note": "One modular unit; the first commercial unit (Fairfield, OH) is rated at up to 3,100 t/yr feed. Scale is a design variable, not sampled."
+"sources": "this work (modular scale)",
+"note": "One modular unit; scale is a design variable, varied from 1,000 to 30,000 t/yr in the scenarios, not sampled."
 },
 {
 "key": "w_Ni",
@@ -269,7 +269,7 @@
 "high": 0.995,
 "dist": "tri",
 "conf": "B",
-"sources": "nthcycle2024; fastmarkets2024; baxter2023",
+"sources": "baxter2023",
 "note": ">90% on a metals basis claimed for electro-extraction; 97-99% typical for MHP precipitation."
 },
 {
@@ -295,7 +295,7 @@
 "high": 150.0,
 "dist": "fixed",
 "conf": "B",
-"sources": "nthpatent2025; sarangi2025; crundwell2011",
+"sources": "vecitis2025patent; sarangi2025; crundwell2011",
 "note": "Design variable. Patent discloses 5-700 mA/cm2; electrochemical Ni(OH)2 precipitation tested at 5-50 mA/cm2; Co electrowinning 22-30 mA/cm2."
 },
 {
