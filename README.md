@@ -27,6 +27,9 @@ The code compares two ways of supplying base for mixed hydroxide precipitation (
 | `results/` | Results of the three versions as JSON (`core`, `unc`, `opt`, `ml`, `numbers`) |
 | `figs/ph95/` | Figures of the revised manuscript |
 | `tests/test_reference.py` | The engine against stored results of the submitted version |
+| `tests/test_balances.py` | Unit tests of the Faraday, mass, energy and cash-flow balances (version 1.1.0) |
+| `revision/` | Scripts of the analyses added in revision: paired-difference Morris, Sobol', grouped Sobol' and Shapley effects (`gsa_delta.py`, `shapley3000.py`), structural and scenario tests (`scen.py`), SIT speciation with PHREEQC (`speciation_sit.py`, needs `phreeqpython` and the ThermoChimie `sit.dat`) |
+| `RERUN_GUIDE.md` | Four commands and expected numbers for an independent re-run |
 | `calculator/` | Browser calculator of the submitted version (fixed yield, catholyte pH 8.5) |
 | `engine_tools/export_scores.py` | How the unit scores were exported from the ecoinvent matrices |
 
@@ -79,6 +82,11 @@ The scripts that produced the submitted manuscript were not archived. This code 
 `tests/test_reference.py` repeats the first three checks. Quantities that depend on random numbers (Monte Carlo summaries, Morris and Sobol' indices, rank stability, NSGA-II fronts, surrogate metrics) use the same methods and sample sizes with new draws, so they differ from the submitted values within sampling error. The stochastic cash-flow module and the surrogate training set were re-implemented from their description in the manuscript; their definitions are in `src/run_unc.py` and `src/run_ml.py`. The surrogate metrics agree with the submitted ones; the stochastic cash flows give a higher probability of a positive NPV with lithium recovery than the submitted version. Sheet `29_Differences` of Supplementary Data S1 lists every value side by side.
 
 Random seeds: Monte Carlo 20261019, Morris 20261020, Sobol' 7, rank stability 20261021, stochastic cash flows 20261022, NSGA-II 42, surrogates 11.
+
+## Version history
+
+- 1.1.0 (December 2026): unit tests (`tests/test_balances.py`), revision analyses (`revision/`), re-run guide; the unsourced primary-metal validation point and the press-release sources of the reference plant scale were removed. No result of the engine changed.
+- 1.0.0 (November 2026): first deposit.
 
 ## Licence and citation
 

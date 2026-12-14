@@ -4,6 +4,7 @@
 set -euo pipefail
 export EE_HOME="$(pwd)"; export EE_VARIANT="${EE_VARIANT:-ph95}"
 python tests/test_reference.py       # the engine against the submitted results (base designs, 882 designs, 2,000 Monte Carlo draws)
+python tests/test_balances.py        # unit tests: Faraday, mass, energy and cash-flow balances (added in version 1.1.0)
 python src/run_core.py               # base designs, 87 scenarios, enumeration and Pareto fronts, one-at-a-time, break-even, pH sweep
 python src/run_unc.py 10000 2048     # Monte Carlo (seed 20261019), correlations, Morris (20261020), Sobol' (7), rank stability (20261021), stochastic cash flows (20261022)
 python src/run_gsa.py                # prints the sums of the Sobol' indices quoted in Section 3.5
